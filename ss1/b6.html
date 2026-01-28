@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let name = prompt("Hãy nhạp tên sách : ");
+      let number = prompt("Số thứ tự của sách : ");
+      number = Number(number);
+      console.log(`Tên sách gốc : ${name}`);
+      console.log(
+        `Mã sách sau khi chuẩn hóa là : LIB - ${name.trim().toUpperCase()} - ${number}`,
+      );
+    </script>
+  </body>
+</html>
